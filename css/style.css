@@ -1,4 +1,4 @@
-/* ====== RESET Y GENERALES ====== */
+
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +13,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ====== COLORES ====== */
+
 :root {
     --neon: #ff2ecf;
     --cyan: #00e5ff;
@@ -21,7 +21,7 @@ body {
     --cyan-glow: 0 0 15px #00e5ff;
 }
 
-/* ====== HEADER ====== */
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -61,7 +61,7 @@ body {
     cursor: pointer;
 }
 
-/* ====== NAVEGACIÓN ====== */
+
 .navegacion {
     display: flex;
     justify-content: center;
@@ -82,7 +82,7 @@ body {
     color: var(--neon);
 }
 
-/* ====== HERO ====== */
+
 .hero {
     display: flex;
     justify-content: space-between;
@@ -135,7 +135,7 @@ body {
     max-width: 100%;
 }
 
-/* ====== CATEGORÍAS ====== */
+
 .categoria-titulo {
     text-align: center;
     color: var(--cyan);
@@ -181,7 +181,7 @@ body {
     color: var(--cyan);
 }
 
-/* ====== PRODUCTOS DESTACADOS ====== */
+
 .destacados-titulo {
     text-align: center;
     color: var(--neon);
@@ -198,7 +198,7 @@ body {
     padding: 20px;
 }
 
-/* ====== TARJETAS DE PRODUCTO ====== */
+
 .tarjeta {
     width: 200px;
     padding: 15px;
@@ -278,7 +278,7 @@ body {
     color: #000;
 }
 
-/* ====== SERVICIOS ====== */
+
 .servicios {
     display: flex;
     justify-content: center;
@@ -324,7 +324,7 @@ body {
     font-size: 40px;
 }
 
-/* ====== FOOTER ====== */
+
 .footer {
     display: flex;
     justify-content: space-between;
@@ -428,7 +428,6 @@ body {
     width: 30px;
 }
 
-/* ====== RESPONSIVE ====== */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
